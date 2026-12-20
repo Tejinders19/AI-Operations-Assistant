@@ -1,0 +1,29 @@
+[
+  {
+    "ticket_id": "INC10001",
+    "employee_id": "EMP1001",
+    "category": "Laptop",
+    "description": "Laptop battery is draining quickly.",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created_date": "2026-12-15"
+  },
+  {
+    "ticket_id": "INC10002",
+    "employee_id": "EMP1002",
+    "category": "Email",
+    "description": "Unable to send emails from Outlook.",
+    "priority": "High",
+    "status": "Open",
+    "created_date": "2026-12-17"
+  },
+  {
+    "ticket_id": "INC10003",
+    "employee_id": "EMP1004",
+    "category": "VPN",
+    "description": "VPN connection disconnects frequently.",
+    "priority": "Medium",
+    "status": "Resolved",
+    "created_date": "2026-12-10"
+  }
+]

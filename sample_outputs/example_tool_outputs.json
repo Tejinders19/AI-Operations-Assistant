@@ -1,0 +1,39 @@
+{
+  "knowledge_search": {
+    "success": true,
+    "message": "Found 1 relevant article(s).",
+    "results": [
+      {
+        "article_id": "KB001",
+        "title": "Reset your VPN password",
+        "category": "VPN"
+      }
+    ]
+  },
+  "ticket_lookup": {
+    "success": true,
+    "message": "Found 1 support ticket(s).",
+    "tickets": [
+      {
+        "ticket_id": "INC10001",
+        "employee_id": "EMP1001",
+        "category": "Laptop",
+        "priority": "Medium",
+        "status": "In Progress"
+      }
+    ]
+  },
+  "ticket_creation_example": {
+    "success": true,
+    "message": "Ticket INC10004 was created successfully.",
+    "ticket": {
+      "ticket_id": "INC10004",
+      "employee_id": "EMP1003",
+      "category": "Printer",
+      "priority": "Medium",
+      "status": "Open",
+      "created_date": "2026-12-20"
+    },
+    "note": "Illustrative example; the actual generated ticket ID depends on the current tickets.json data."
+  }
+}

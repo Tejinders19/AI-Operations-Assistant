@@ -1,0 +1,52 @@
+[
+  {
+    "article_id": "KB001",
+    "title": "Reset your VPN password",
+    "category": "VPN",
+    "keywords": [
+      "vpn",
+      "password",
+      "reset",
+      "login"
+    ],
+    "content": "Open the company password portal and sign in with your employee account. Select Change Password, follow the verification steps, and set a new password. Reconnect the VPN using the new password. If you cannot access the portal, contact the IT support team."
+  },
+  {
+    "article_id": "KB002",
+    "title": "Troubleshoot Outlook email issues",
+    "category": "Email",
+    "keywords": [
+      "outlook",
+      "email",
+      "mail",
+      "send",
+      "receive"
+    ],
+    "content": "Check your internet connection and confirm that Outlook is not in Offline mode. Restart Outlook. If the issue continues, use Outlook on the web to check whether the mailbox is working and contact IT support with the error message."
+  },
+  {
+    "article_id": "KB003",
+    "title": "Basic laptop troubleshooting",
+    "category": "Laptop",
+    "keywords": [
+      "laptop",
+      "battery",
+      "slow",
+      "restart"
+    ],
+    "content": "Restart the laptop and check whether pending system updates are available. For battery issues, disconnect unnecessary peripherals and check battery usage in system settings. If the battery continues to drain unusually quickly, raise an IT support ticket."
+  },
+  {
+    "article_id": "KB004",
+    "title": "Connect to the company Wi-Fi",
+    "category": "Network",
+    "keywords": [
+      "wifi",
+      "wi-fi",
+      "network",
+      "internet",
+      "connection"
+    ],
+    "content": "Select the TechNova-Employee Wi-Fi network and sign in using your company credentials. If the connection fails, turn Wi-Fi off and on, reconnect, and restart the device. Contact IT support if the issue remains."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "employee_id": "EMP1001",
+    "name": "Aarav Sharma",
+    "department": "Finance",
+    "email": "aarav.sharma@technova.example"
+  },
+  {
+    "employee_id": "EMP1002",
+    "name": "Priya Mehta",
+    "department": "Human Resources",
+    "email": "priya.mehta@technova.example"
+  },
+  {
+    "employee_id": "EMP1003",
+    "name": "Rohan Verma",
+    "department": "IT",
+    "email": "rohan.verma@technova.example"
+  },
+  {
+    "employee_id": "EMP1004",
+    "name": "Neha Kapoor",
+    "department": "Sales",
+    "email": "neha.kapoor@technova.example"
+  }
+]

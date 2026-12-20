@@ -1,0 +1,16 @@
+{
+  "knowledge_search": "How can I reset my VPN password?",
+  "ticket_lookup": "Can you check my existing laptop issue? My employee ID is EMP1001.",
+  "ticket_creation": {
+    "initial_request": "My office printer is not working. Please raise a ticket.",
+    "follow_up_employee_id": "EMP1003",
+    "follow_up_category": "Printer",
+    "follow_up_description": "The office printer is showing an offline message.",
+    "priority": "Medium"
+  },
+  "duplicate_ticket": {
+    "employee_id": "EMP1001",
+    "category": "Laptop",
+    "description": "Laptop battery is draining quickly."
+  }
+}
